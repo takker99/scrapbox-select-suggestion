@@ -5,16 +5,19 @@
     "jsr:@core/unknownutil@4": "4.3.0",
     "jsr:@core/unknownutil@^4.3.0": "4.3.0",
     "jsr:@cosense/std@0.28": "0.28.4",
+    "jsr:@cosense/std@0.33.0": "0.33.0",
     "jsr:@cosense/std@~0.29.3": "0.29.16",
     "jsr:@cosense/std@~0.32.2": "0.32.2",
     "jsr:@cosense/types@0.10": "0.10.10",
     "jsr:@cosense/types@0.11": "0.11.9",
+    "jsr:@cosense/types@0.12": "0.12.0",
     "jsr:@cosense/types@~0.10.4": "0.10.10",
     "jsr:@cosense/types@~0.11.8": "0.11.9",
     "jsr:@std/assert@1": "1.0.19",
     "jsr:@std/assert@^1.0.19": "1.0.19",
     "jsr:@std/async@1": "1.3.0",
     "jsr:@std/async@^1.0.14": "1.3.0",
+    "jsr:@std/async@^1.5.1": "1.5.1",
     "jsr:@std/encoding@1": "1.0.10",
     "jsr:@std/fs@^1.0.23": "1.0.23",
     "jsr:@std/internal@^1.0.12": "1.0.13",
@@ -34,6 +37,7 @@
     "npm:option-t@53": "53.0.0",
     "npm:option-t@^49.1.0": "49.3.0",
     "npm:option-t@^50.0.2": "50.0.2",
+    "npm:option-t@^56.1.2": "56.1.2",
     "npm:preact@10": "10.28.4"
   },
   "jsr": {
@@ -74,11 +78,24 @@
         "npm:option-t@53"
       ]
     },
+    "@cosense/std@0.33.0": {
+      "integrity": "897f725dd4930b6a1b5e0c8cb9a84ff887814ced1b27d3c9caf7d38e3786512c",
+      "dependencies": [
+        "jsr:@core/iterutil",
+        "jsr:@core/unknownutil@^4.3.0",
+        "jsr:@cosense/types@0.12",
+        "jsr:@std/async@^1.5.1",
+        "npm:option-t@^56.1.2"
+      ]
+    },
     "@cosense/types@0.10.10": {
       "integrity": "16575916902f22a7d401edbd2305324cfcb378aa2bc39a4fef7ba81a1c84a0a1"
     },
     "@cosense/types@0.11.9": {
       "integrity": "a5f79ec641448266d5cc96abab44f7aa093d15154a228a41d9b64f2a17865b53"
+    },
+    "@cosense/types@0.12.0": {
+      "integrity": "25a9f9b0983387cf963733fce4b5f6550acf798b83104df6b4d980dab2c9b2a7"
     },
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
@@ -88,6 +105,9 @@
     },
     "@std/async@1.3.0": {
       "integrity": "80485538a4f7baaa46bfe2246168069e02ed142b9f9079cd164f43bb060ad9e9"
+    },
+    "@std/async@1.5.1": {
+      "integrity": "c82455dc70cab29a0adf3ac8075db934785bffdd3902af5afcf25d21a74cfd86"
     },
     "@std/encoding@1.0.10": {
       "integrity": "8783c6384a2d13abd5e9e87a7ae0520a30e9f56aeeaa3bdf910a3eaaf5c811a1"
@@ -161,6 +181,9 @@
     },
     "option-t@53.0.0": {
       "integrity": "sha512-qsyo1cFXfUN1MVnxTrpcy+V4tJYEBvEQmeiDkC6m5W/V2JiNfs4V/qXmDGZg4k9XRR1EWkv3jT8TXSZnhGPBLA=="
+    },
+    "option-t@56.1.2": {
+      "integrity": "sha512-FEEXXhblMiDmQbXC/mBUT9VTHKt2V7nIWXEgPPsBP8bZXq4w3sejmWGPdZ+zoKL6GzQLRyYUeV6ZQ1zWH8GIUw=="
     },
     "preact@10.28.4": {
       "integrity": "sha512-uKFfOHWuSNpRFVTnljsCluEFq57OKT+0QdOiQo8XWnQ/pSvg7OpX5eNOejELXJMWy+BwM2nobz0FkvzmnpCNsQ=="
