@@ -5,6 +5,7 @@
     "jsr:@core/unknownutil@4": "4.3.0",
     "jsr:@core/unknownutil@^4.3.0": "4.3.0",
     "jsr:@cosense/std@0.28": "0.28.4",
+    "jsr:@cosense/std@0.33": "0.33.0",
     "jsr:@cosense/std@0.33.0": "0.33.0",
     "jsr:@cosense/std@~0.29.3": "0.29.16",
     "jsr:@cosense/std@~0.32.2": "0.32.2",
@@ -25,14 +26,17 @@
     "jsr:@std/path@^1.1.4": "1.1.4",
     "jsr:@std/testing@1": "1.0.18",
     "jsr:@takker/cosense-storage@0.3": "0.3.4",
+    "jsr:@takker/cosense-storage@0.3.5": "0.3.5",
     "jsr:@takker/debug-js@0.1": "0.1.2",
     "jsr:@takker/md5@0.1": "0.1.0",
     "jsr:@takker/throttle@0.3": "0.3.1",
     "npm:@logtape/logtape@0.8": "0.8.2",
+    "npm:@logtape/logtape@~0.8.2": "0.8.2",
     "npm:comlink@4": "4.4.2",
     "npm:date-fns@4": "4.1.0",
     "npm:idb@8": "8.0.3",
     "npm:idb@^8.0.1": "8.0.3",
+    "npm:idb@^8.0.3": "8.0.3",
     "npm:option-t@51": "51.1.1",
     "npm:option-t@53": "53.0.0",
     "npm:option-t@^49.1.0": "49.3.0",
@@ -141,9 +145,20 @@
       "dependencies": [
         "jsr:@cosense/std@~0.29.3",
         "jsr:@cosense/types@~0.10.4",
-        "npm:@logtape/logtape",
+        "npm:@logtape/logtape@0.8",
         "npm:date-fns",
         "npm:idb@^8.0.1",
+        "npm:option-t@^50.0.2"
+      ]
+    },
+    "@takker/cosense-storage@0.3.5": {
+      "integrity": "e3c5f4f7b79c4d2caed9629df9d3e5d22aae9cfa9bb1e560746ab6590fba0f50",
+      "dependencies": [
+        "jsr:@cosense/std@0.33",
+        "jsr:@cosense/types@0.12",
+        "npm:@logtape/logtape@~0.8.2",
+        "npm:date-fns",
+        "npm:idb@^8.0.3",
         "npm:option-t@^50.0.2"
       ]
     },
