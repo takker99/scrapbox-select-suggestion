@@ -1,1 +1,1 @@
-export * from "jsr:@cosense/std@^0.32.2/rest";
+export * from "jsr:@cosense/std@0.33.0/rest";
